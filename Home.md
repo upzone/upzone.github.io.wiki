@@ -1,1 +1,1 @@
-Welcome to the (upzone)[upzone.github.io] wiki!
+Welcome to the [upzone](http://upzone.github.io) wiki!
